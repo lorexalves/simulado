@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questões</title>
+    <link rel="stylesheet" href="estilo.css">
+   
+</head>
+<body>
+    <div class="button">
+        <a type="button" href="../criar/alter.html"><button>criar alter</button></a>
+        
+       
+    </div>
+</body>
+<form method="post" action="alter.php">
+    <input type="hidden" name="operacao" value="incluir">
+       
+        <label for="correta">Resposta correta:</label>
+        <input type="text" name="resposta1" id="1">
+       
+        <label for="errada1">Resposta errada 1:</label>
+        <input type="text" name="resposta2" id="0">
+       
+        <label for="errada2">Resposta errada 2:</label>
+        <input type="text" name="resposta3" id="0">
+       
+        <label for="errada3">Resposta errada 3:</label>
+        <input type="text" name="resposta4" id="0">
+       
+        <input type="submit" value="Enviar">
+    </form>
+</html>
